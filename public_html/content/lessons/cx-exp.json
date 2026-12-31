@@ -1,0 +1,370 @@
+{
+ "id": "cx-exp",
+ "unit": "complex",
+ "title": "الشكل الأسي لعدد عقدي",
+ "book": {
+  "part": 2,
+  "pages": "114–116"
+ },
+ "minutes": {
+  "learn": 30,
+  "practice": 30
+ },
+ "summary": {
+  "idea": "العدد $\\cos\\theta+i\\sin\\theta$ يتصرّف كالتابع الأسي: جداء اثنين منها يجمع الزاويتين. لذلك نرمز إليه بـ $e^{i\\theta}$، ونكتب كل عدد غير معدوم بالشكل المختصر $z=re^{i\\theta}$، فتصير الحسابات قواعدَ قوى عادية.",
+  "rules": [
+   "$e^{i\\theta}=\\cos\\theta+i\\sin\\theta$، و $|e^{i\\theta}|=1$؛ وخصوصاً $e^{i\\pi/2}=i$ و $e^{i\\pi}=-1$.",
+   "$z\\ne0$: $z=|z|e^{i\\theta}$ حيث $\\theta=\\arg z$ (الشكل الأسي).",
+   "$re^{i\\theta}\\times r^\\prime e^{i\\theta^\\prime}=rr^\\prime e^{i(\\theta+\\theta^\\prime)}$ و $\\dfrac{re^{i\\theta}}{r^\\prime e^{i\\theta^\\prime}}=\\dfrac r{r^\\prime}e^{i(\\theta-\\theta^\\prime)}$.",
+   "$\\overline{re^{i\\theta}}=re^{-i\\theta}$، و $re^{i\\theta}=r^\\prime e^{i\\theta^\\prime}\\iff r=r^\\prime$ و $\\theta=\\theta^\\prime\\ (2\\pi)$.",
+   "دوموافر: $(e^{i\\theta})^n=e^{in\\theta}$. وأويلر: $\\cos\\theta=\\dfrac{e^{i\\theta}+e^{-i\\theta}}2$، $\\sin\\theta=\\dfrac{e^{i\\theta}-e^{-i\\theta}}{2i}$."
+  ],
+  "example": {
+   "q": "$z_1=2e^{i\\pi/4}$ و $z_2=\\frac32e^{i\\pi/2}$: $z_1z_2=?$",
+   "a": "$3e^{i3\\pi/4}$"
+  },
+  "visual": {
+   "type": "geo",
+   "axes": {
+    "x": "Re",
+    "y": "Im"
+   },
+   "view": [
+    -1.9,
+    1.9,
+    -1.9,
+    1.9
+   ],
+   "points": {
+    "O": [
+     0,
+     0
+    ],
+    "Z1": "pol(r,t)",
+    "Z2": "pol(r*r,2*t)",
+    "Z3": "pol(r*r*r,3*t)",
+    "Z4": "pol(r*r*r*r,4*t)",
+    "Z5": "pol(r*r*r*r*r,5*t)"
+   },
+   "params": {
+    "r": [
+     0.85,
+     1.12,
+     1,
+     0.01
+    ],
+    "t": [
+     0,
+     120,
+     40,
+     5
+    ]
+   },
+   "paramLabels": {
+    "r": "r",
+    "t": "θ°"
+   },
+   "nolabel": [
+    "O"
+   ],
+   "display": {
+    "Z1": "z",
+    "Z2": "z²",
+    "Z3": "z³",
+    "Z4": "z⁴",
+    "Z5": "z⁵"
+   },
+   "circles": [
+    {
+     "c": "O",
+     "r": 1,
+     "dash": true,
+     "color": "muted"
+    }
+   ],
+   "segs": [
+    {
+     "p": "Z1Z2",
+     "color": "gold"
+    },
+    {
+     "p": "Z2Z3",
+     "color": "gold"
+    },
+    {
+     "p": "Z3Z4",
+     "color": "gold"
+    },
+    {
+     "p": "Z4Z5",
+     "color": "gold"
+    }
+   ],
+   "vecs": [
+    {
+     "p": "OZ1",
+     "color": "main"
+    }
+   ],
+   "read": [
+    "$z=[[r]]e^{i\\,[[t]]^\\circ}$، فـ $z^n=[[r]]^n\\,e^{i\\,n\\times[[t]]^\\circ}$"
+   ],
+   "caption": "قوى $z=re^{i\\theta}$: كل ضرب بـ $z$ يدوّر بزاوية $\\theta$ ويضرب الطول بـ $r$. مع $r=1$ تبقى القوى على دائرة الوحدة."
+  }
+ },
+ "sections": [
+  {
+   "id": "unit",
+   "title": "حالة عدد طويلته الواحد (تعريف 4)",
+   "body": "يُكتب كل عدد عقدي طويلته $1$ بالصيغة $\\cos\\theta+i\\sin\\theta$، وبالعكس. نرمز إلى مجموعة هذه الأعداد بـ $\\mathbb U=\\{z\\in\\mathbb C:|z|=1\\}=\\{\\cos\\theta+i\\sin\\theta:\\theta\\in\\mathbb R\\}$.\n\nالتابع $\\mathcal E:\\theta\\mapsto\\cos\\theta+i\\sin\\theta$ يحقق الخاصة المهمة $\\mathcal E(\\theta+\\theta^\\prime)=\\mathcal E(\\theta)\\cdot\\mathcal E(\\theta^\\prime)$ (من قوانين $\\cos(\\theta+\\theta^\\prime)$ و $\\sin(\\theta+\\theta^\\prime)$). فهو يؤدّي دوراً يشبه دور التابع الأسي: يحوّل المجموع إلى جداء.\n\n**تعريف 4:** نرمز إلى العدد العقدي الذي طويلته $1$ وزاويته $\\theta$ بالرمز $e^{i\\theta}$: $e^{i\\theta}=\\cos\\theta+i\\sin\\theta$. وعلى وجه الخصوص $e^{i\\frac\\pi2}=i$ و $e^{i\\pi}=-1$.\n\n**فكّر:** لمّا كان $0=i\\times0$ صار هناك تعريفان للعدد $e^0$؛ تحقّق أنهما متّفقان: $e^{i\\cdot0}=\\cos0+i\\sin0=1$."
+  },
+  {
+   "id": "general",
+   "title": "الحالة العامة (تعريف 5، مبرهنة 7، نتيجة 8)",
+   "body": "يُكتب كل عدد غير معدوم بالصيغة $z=|z|(\\cos\\theta+i\\sin\\theta)=|z|e^{i\\theta}$. **تعريف 5:** الشكل الأسي لعدد عقدي غير معدوم $z$ زاويته $\\theta$ هو الصيغة $z=|z|e^{i\\theta}$.\n\n**مبرهنة 7:** لعددين موجبين تماماً $r,r^\\prime$ وعددين حقيقيين $\\theta,\\theta^\\prime$: $re^{i\\theta}\\times r^\\prime e^{i\\theta^\\prime}=rr^\\prime e^{i(\\theta+\\theta^\\prime)}$، $\\dfrac{re^{i\\theta}}{r^\\prime e^{i\\theta^\\prime}}=\\dfrac r{r^\\prime}e^{i(\\theta-\\theta^\\prime)}$، $\\overline{re^{i\\theta}}=re^{-i\\theta}$، $re^{i\\theta}=r^\\prime e^{i\\theta^\\prime}\\iff(r=r^\\prime,\\ \\theta=\\theta^\\prime\\ (2\\pi))$.\n\n**نتيجة 8:** ① **دستور دوموافر:** $(e^{i\\theta})^n=e^{in\\theta}$ لكل $n\\in\\mathbb Z$. ② **علاقتا أويلر:** $\\cos\\theta=\\dfrac{e^{i\\theta}+e^{-i\\theta}}2$ و $\\sin\\theta=\\dfrac{e^{i\\theta}-e^{-i\\theta}}{2i}$."
+  },
+  {
+   "id": "examples",
+   "title": "أمثلة: الانتقال بين الشكلين، وتعيين شكل أسي",
+   "body": "**①** صور الأعداد $z_1=2e^{i\\pi/4}$، $z_2=\\frac32e^{i\\pi/2}$، $z_3=\\sqrt3e^{-i2\\pi/3}$: نرسم نصف المستقيم من $O$ بالزاوية المطلوبة ونعيّن النقطة على البعد المطلوب. الأشكال الجبرية: $z_1=\\sqrt2+i\\sqrt2$، $z_2=\\frac32i$، $z_3=-\\frac{\\sqrt3}2-\\frac32i$.\n\n**②** وبالعكس: $\\sqrt3+i=2e^{i\\pi/6}$، و $-1=e^{i\\pi}$، و $-2-2i=2\\sqrt2e^{-i3\\pi/4}$.\n\n**③** $z_1z_2=3e^{i\\left(\\frac\\pi4+\\frac\\pi2\\right)}=3e^{i3\\pi/4}$، $\\frac{z_1}{z_2}=\\frac43e^{-i\\pi/4}$، $z_3^5=9\\sqrt3e^{-i10\\pi/3}=9\\sqrt3e^{i2\\pi/3}$.\n\n**④ تعيين شكل أسي:** $\\theta\\in\\left]-\\frac\\pi2,\\frac\\pi2\\right[$ و $z=1+e^{2i\\theta}$. $z=1+\\cos2\\theta+i\\sin2\\theta=2\\cos^2\\theta+2i\\sin\\theta\\cos\\theta=2\\cos\\theta\\,(\\cos\\theta+i\\sin\\theta)=(2\\cos\\theta)e^{i\\theta}$. ولأن $\\cos\\theta>0$ على هذا المجال، فهذا هو الشكل الأسي: $|z|=2\\cos\\theta$ و $\\arg z=\\theta$."
+  }
+ ],
+ "examples": [
+  {
+   "q": "اكتب بالشكل الأسي $z=2\\sqrt3+6i$.",
+   "solution": {
+    "steps": [
+     {
+      "t": "$|z|=\\sqrt{12+36}=4\\sqrt3$، و $z=4\\sqrt3\\left(\\frac12+\\frac{\\sqrt3}2i\\right)$."
+     }
+    ],
+    "final": "$4\\sqrt3\\,e^{i\\pi/3}$"
+   }
+  },
+  {
+   "q": "$z_1=e^{i\\pi/3}$ و $z_2=3e^{-i\\pi/4}$. احسب $\\frac{z_1}{z_2}$.",
+   "solution": {
+    "steps": [
+     {
+      "t": "$\\frac13e^{i\\left(\\frac\\pi3+\\frac\\pi4\\right)}$."
+     }
+    ],
+    "final": "$\\frac13e^{i7\\pi/12}$"
+   }
+  },
+  {
+   "q": "اكتب بالشكل الأسي $z=-12e^{i\\pi/4}$.",
+   "solution": {
+    "steps": [
+     {
+      "t": "$-1=e^{i\\pi}$، فـ $z=12e^{i(\\pi/4+\\pi)}$."
+     }
+    ],
+    "final": "$12e^{-i3\\pi/4}$"
+   }
+  }
+ ],
+ "exercises": [
+  {
+   "id": "x1",
+   "level": 1,
+   "type": "mcq",
+   "q": "$e^{i\\pi}=$",
+   "choices": [
+    "$-1$",
+    "$1$",
+    "$i$",
+    "$0$"
+   ],
+   "answer": 0,
+   "mistakes": {
+    "1": "هذا $e^{0}$ أو $e^{2i\\pi}$.",
+    "2": "هذا $e^{i\\pi/2}$.",
+    "3": "$|e^{i\\theta}|=1$ دائماً."
+   },
+   "hints": [
+    "$\\cos\\pi+i\\sin\\pi$."
+   ],
+   "solution": {
+    "steps": [
+     {
+      "t": "$-1+0i$."
+     }
+    ],
+    "final": "$-1$"
+   }
+  },
+  {
+   "id": "x2",
+   "level": 1,
+   "type": "mcq",
+   "q": "$2e^{i\\pi/3}\\times3e^{i\\pi/6}=$",
+   "choices": [
+    "$6e^{i\\pi/2}$",
+    "$5e^{i\\pi/2}$",
+    "$6e^{i\\pi/18}$",
+    "$6e^{i\\pi/6}$"
+   ],
+   "answer": 0,
+   "mistakes": {
+    "1": "الطويلات **تُضرب** لا تُجمع.",
+    "2": "الزوايا **تُجمع** لا تُضرب.",
+    "3": "$\\frac\\pi3+\\frac\\pi6=\\frac\\pi2$."
+   },
+   "hints": [
+    "مبرهنة 7."
+   ],
+   "solution": {
+    "steps": [
+     {
+      "t": "$6e^{i(\\pi/3+\\pi/6)}$."
+     }
+    ],
+    "final": "$6e^{i\\pi/2}=6i$"
+   }
+  },
+  {
+   "id": "x3",
+   "level": 2,
+   "type": "numeric",
+   "q": "$z=\\sqrt2e^{2i\\pi/3}$. احسب $|z^4|$.",
+   "answer": "4",
+   "hints": [
+    "$|z^n|=|z|^n$."
+   ],
+   "solution": {
+    "steps": [
+     {
+      "t": "$(\\sqrt2)^4=4$."
+     }
+    ],
+    "final": "$4$"
+   }
+  },
+  {
+   "id": "x4",
+   "level": 2,
+   "type": "mcq",
+   "q": "مرافق $3e^{i\\pi/5}$:",
+   "choices": [
+    "$3e^{-i\\pi/5}$",
+    "$-3e^{i\\pi/5}$",
+    "$\\frac13e^{i\\pi/5}$",
+    "$3e^{i4\\pi/5}$"
+   ],
+   "answer": 0,
+   "mistakes": {
+    "1": "هذا $-z$.",
+    "2": "هذا قريب من المقلوب.",
+    "3": "هذه زاوية $-\\bar z$."
+   },
+   "hints": [
+    "المرافق يعكس الزاوية."
+   ],
+   "solution": {
+    "steps": [
+     {
+      "t": "$\\overline{re^{i\\theta}}=re^{-i\\theta}$."
+     }
+    ],
+    "final": "$3e^{-i\\pi/5}$"
+   }
+  },
+  {
+   "id": "x5",
+   "level": 2,
+   "type": "mcq",
+   "q": "$\\cos\\theta=$",
+   "choices": [
+    "$\\frac{e^{i\\theta}+e^{-i\\theta}}2$",
+    "$\\frac{e^{i\\theta}-e^{-i\\theta}}2$",
+    "$\\frac{e^{i\\theta}+e^{-i\\theta}}{2i}$",
+    "$e^{i\\theta}+e^{-i\\theta}$"
+   ],
+   "answer": 0,
+   "mistakes": {
+    "1": "هذا $i\\sin\\theta$.",
+    "2": "المقام $2$ لا $2i$.",
+    "3": "لا تنسَ القسمة على $2$."
+   },
+   "hints": [
+    "$e^{i\\theta}+e^{-i\\theta}=2\\cos\\theta$."
+   ],
+   "solution": {
+    "steps": [
+     {
+      "t": "علاقة أويلر."
+     }
+    ],
+    "final": "$\\frac{e^{i\\theta}+e^{-i\\theta}}2$"
+   }
+  },
+  {
+   "id": "x6",
+   "level": 2,
+   "type": "numeric",
+   "q": "$z=(1+i\\sqrt3)^4$. إذا كان $z=16e^{i\\alpha\\pi}$ مع $\\alpha\\in]-1,1]$، فما $\\alpha$؟",
+   "answer": "-2/3",
+   "hints": [
+    "$1+i\\sqrt3=2e^{i\\pi/3}$."
+   ],
+   "solution": {
+    "steps": [
+     {
+      "t": "$z=16e^{i4\\pi/3}=16e^{-i2\\pi/3}$."
+     }
+    ],
+    "final": "$-\\frac23$"
+   }
+  },
+  {
+   "id": "x7",
+   "level": 3,
+   "type": "written",
+   "marks": 10,
+   "q": "$Z=\\dfrac{-\\sqrt2}{1+i}e^{i\\pi/3}$. بيّن صحة أو خطأ كلٍّ من: ① $|Z|=1$ ② $Z=-(1-i)e^{i\\pi/3}$ ③ $\\arg Z=-\\frac\\pi{12}$ ④ $Z=e^{i13\\pi/12}$.",
+   "hints": [
+    "اكتب $\\frac{-\\sqrt2}{1+i}$ بالشكل الأسي."
+   ],
+   "solution": {
+    "steps": [
+     {
+      "t": "$-\\sqrt2=\\sqrt2e^{i\\pi}$ و $1+i=\\sqrt2e^{i\\pi/4}$، إذن $\\frac{-\\sqrt2}{1+i}=e^{i3\\pi/4}$ و $Z=e^{i(3\\pi/4+\\pi/3)}=e^{i13\\pi/12}$."
+     },
+     {
+      "t": "① صحيحة. ④ صحيحة. ③ خاطئة: $\\arg Z=\\frac{13\\pi}{12}=-\\frac{11\\pi}{12}\\ (2\\pi)$."
+     },
+     {
+      "t": "② خاطئة: $\\frac{-\\sqrt2}{1+i}=-\\frac{\\sqrt2(1-i)}2=-\\frac{1-i}{\\sqrt2}$، فـ $Z=-\\frac{1-i}{\\sqrt2}e^{i\\pi/3}$ وطويلة $-(1-i)e^{i\\pi/3}$ هي $\\sqrt2\\ne1$."
+     }
+    ],
+    "final": "① و ④ صحيحتان، ② و ③ خاطئتان",
+    "rubric": [
+     {
+      "t": "الشكل الأسي لـ $Z$",
+      "marks": 4
+     },
+     {
+      "t": "الحكم على ① و ④",
+      "marks": 3
+     },
+     {
+      "t": "الحكم على ② و ③",
+      "marks": 3
+     }
+    ]
+   }
+  }
+ ],
+ "mastery": {
+  "exercises": [
+   "x1",
+   "x2",
+   "x3",
+   "x4"
+  ],
+  "pass": 0.75
+ },
+ "generators": [],
+ "textbook": []
+}

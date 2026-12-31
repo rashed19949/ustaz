@@ -1,0 +1,18 @@
+{
+  "name": "أستاذ – مدرّس الرياضيات الذكي",
+  "short_name": "أستاذ",
+  "description": "شرح وحل تمارين وامتحانات تجريبية لرياضيات البكالوريا العلمي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f3ea",
+  "theme_color": "#2346a0",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "sample-a",
+ "title": "عيّنة تجريبية (أ)",
+ "year": 2027,
+ "session": "عيّنة",
+ "kind": "sample",
+ "sample": true,
+ "note": "أسئلة كتبناها لتجربة شكل المنصة، وليست ورقة وزارية.",
+ "duration": 60,
+ "questions": [
+  {
+   "id": "a1",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "limits-infinity"
+   ],
+   "q": "$\\lim_{x\\to+\\infty}\\dfrac{2x-1}{x+3}=$",
+   "choices": [
+    "$2$",
+    "$-\\dfrac{1}{3}$",
+    "$0$",
+    "$+\\infty$"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$\\lim_{x\\to+\\infty}\\dfrac{2x}{x}=2$",
+      "why": "الدرجتان متساويتان."
+     }
+    ],
+    "final": "$2$"
+   },
+   "mistakes": {
+    "1": "عوّضت الحدود الثابتة بدل الحدود الأعلى درجة."
+   }
+  },
+  {
+   "id": "a2",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "limits-infinity"
+   ],
+   "q": "$\\lim_{x\\to-\\infty}(x^3-x^2)=$",
+   "choices": [
+    "$-\\infty$",
+    "$+\\infty$",
+    "$0$",
+    "$1$"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$\\lim_{x\\to-\\infty}x^3=-\\infty$",
+      "why": "الحد الأعلى درجة، والأس فردي."
+     }
+    ],
+    "final": "$-\\infty$"
+   },
+   "mistakes": {
+    "1": "الأس 3 فردي، فعند $-\\infty$ تكون النهاية $-\\infty$."
+   }
+  },
+  {
+   "id": "a3",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "limits-real"
+   ],
+   "q": "$\\lim_{x\\to2}\\dfrac{x^2-4}{x-2}=$",
+   "choices": [
+    "$4$",
+    "$0$",
+    "$2$",
+    "غير موجودة"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$\\dfrac{x^2-4}{x-2}=\\dfrac{(x-2)(x+2)}{x-2}=x+2$ من أجل $x\\ne2$",
+      "why": "نحلل البسط ونختصر العامل المشترك."
+     },
+     {
+      "t": "$\\lim_{x\\to2}(x+2)=4$"
+     }
+    ],
+    "final": "$4$"
+   },
+   "mistakes": {
+    "1": "حصلت على $\\frac{0}{0}$ وهي حالة عدم تعيين وليست صفراً."
+   }
+  },
+  {
+   "id": "a4",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "deriv-review"
+   ],
+   "q": "إذا كان $f(x)=x^3-3x$ فإن $f'(1)=$",
+   "choices": [
+    "$0$",
+    "$-2$",
+    "$3$",
+    "$1$"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$f'(x)=3x^2-3$"
+     },
+     {
+      "t": "$f'(1)=3-3=0$"
+     }
+    ],
+    "final": "$0$"
+   },
+   "mistakes": {
+    "1": "يبدو أنك حسبت $f(1)$ بدل $f'(1)$."
+   }
+  },
+  {
+   "id": "a5",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "limits-infinity"
+   ],
+   "q": "$\\lim_{x\\to+\\infty}\\left(\\sqrt{x^2+2x}-x\\right)=$",
+   "choices": [
+    "$1$",
+    "$0$",
+    "$2$",
+    "$+\\infty$"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$\\sqrt{x^2+2x}-x=\\dfrac{2x}{\\sqrt{x^2+2x}+x}=\\dfrac{2}{\\sqrt{1+\\frac{2}{x}}+1}$",
+      "why": "الضرب بالمرافق ثم القسمة على $x>0$."
+     },
+     {
+      "t": "النهاية $\\dfrac{2}{2}=1$"
+     }
+    ],
+    "final": "$1$"
+   },
+   "mistakes": {
+    "1": "$\\infty-\\infty$ حالة عدم تعيين وليست صفراً."
+   }
+  },
+  {
+   "id": "a6",
+   "type": "written",
+   "marks": 30,
+   "lessons": [
+    "limits-infinity"
+   ],
+   "q": "ليكن $f(x)=\\dfrac{3x^2+1}{x^2-1}$ المعرّف على $\\mathbb{R}\\setminus\\{-1,1\\}$. احسب نهايتي $f$ عند $+\\infty$ و $-\\infty$، واستنتج معادلة مقارب أفقي للخط البياني.",
+   "solution": {
+    "premium": true,
+    "steps": [
+     {
+      "t": "$\\lim_{x\\to+\\infty}f(x)=\\lim_{x\\to+\\infty}\\dfrac{3x^2}{x^2}=3$"
+     },
+     {
+      "t": "$\\lim_{x\\to-\\infty}f(x)=\\lim_{x\\to-\\infty}\\dfrac{3x^2}{x^2}=3$"
+     },
+     {
+      "t": "المستقيم $y=3$ مقارب أفقي للخط البياني بجوار $\\pm\\infty$."
+     }
+    ],
+    "final": "$y=3$",
+    "rubric": [
+     {
+      "t": "النهاية عند $+\\infty$ تساوي $3$",
+      "marks": 12
+     },
+     {
+      "t": "النهاية عند $-\\infty$ تساوي $3$",
+      "marks": 12
+     },
+     {
+      "t": "الاستنتاج: $y=3$ مقارب أفقي",
+      "marks": 6
+     }
+    ]
+   }
+  }
+ ]
+}

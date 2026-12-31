@@ -1,0 +1,181 @@
+{
+ "id": "sample-b",
+ "title": "عيّنة تجريبية (ب)",
+ "year": 2027,
+ "session": "عيّنة",
+ "kind": "sample",
+ "sample": true,
+ "note": "أسئلة كتبناها لتجربة شكل المنصة، وليست ورقة وزارية.",
+ "duration": 60,
+ "questions": [
+  {
+   "id": "b1",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "limits-infinity"
+   ],
+   "q": "$\\lim_{x\\to+\\infty}\\dfrac{1-x^2}{2x^2+x}=$",
+   "choices": [
+    "$-\\dfrac{1}{2}$",
+    "$\\dfrac{1}{2}$",
+    "$0$",
+    "$-\\infty$"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$\\lim_{x\\to+\\infty}\\dfrac{-x^2}{2x^2}=-\\dfrac{1}{2}$",
+      "why": "الدرجتان متساويتان؛ معامل $x^2$ في البسط هو $-1$."
+     }
+    ],
+    "final": "$-\\dfrac{1}{2}$"
+   },
+   "mistakes": {
+    "1": "انتبه للإشارة: معامل $x^2$ في البسط $-1$."
+   }
+  },
+  {
+   "id": "b2",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "limits-infinity"
+   ],
+   "q": "$\\lim_{x\\to+\\infty}\\dfrac{3}{x-5}=$",
+   "choices": [
+    "$0$",
+    "$3$",
+    "$-\\dfrac{3}{5}$",
+    "$+\\infty$"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$x-5\\to+\\infty$ إذن $\\dfrac{3}{x-5}\\to0$"
+     }
+    ],
+    "final": "$0$"
+   }
+  },
+  {
+   "id": "b3",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "limits-real"
+   ],
+   "q": "$\\lim_{x\\to1}\\dfrac{x^2+x-2}{x-1}=$",
+   "choices": [
+    "$3$",
+    "$0$",
+    "$1$",
+    "$2$"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$x^2+x-2=(x-1)(x+2)$"
+     },
+     {
+      "t": "$\\lim_{x\\to1}(x+2)=3$"
+     }
+    ],
+    "final": "$3$"
+   }
+  },
+  {
+   "id": "b4",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "limits-infinity"
+   ],
+   "q": "$\\lim_{x\\to-\\infty}(2x^2-5x+1)=$",
+   "choices": [
+    "$+\\infty$",
+    "$-\\infty$",
+    "$2$",
+    "$1$"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$\\lim_{x\\to-\\infty}2x^2=+\\infty$",
+      "why": "الأس زوجي."
+     }
+    ],
+    "final": "$+\\infty$"
+   }
+  },
+  {
+   "id": "b5",
+   "type": "mcq",
+   "marks": 10,
+   "lessons": [
+    "continuity"
+   ],
+   "q": "ليكن $f(x)=x+a$ إذا كان $x<1$، و $f(x)=2x$ إذا كان $x\\ge1$. قيمة $a$ التي تجعل $f$ مستمراً عند $1$ هي:",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$0$",
+    "$-1$"
+   ],
+   "answer": 0,
+   "solution": {
+    "steps": [
+     {
+      "t": "$\\lim_{x\\to1^-}f(x)=1+a$ و $f(1)=2$"
+     },
+     {
+      "t": "الاستمرار يتطلب $1+a=2$ أي $a=1$"
+     }
+    ],
+    "final": "$a=1$"
+   }
+  },
+  {
+   "id": "b6",
+   "type": "written",
+   "marks": 30,
+   "lessons": [
+    "limits-infinity"
+   ],
+   "q": "احسب $\\lim_{x\\to+\\infty}\\left(\\sqrt{4x^2+x}-2x\\right)$.",
+   "solution": {
+    "premium": true,
+    "steps": [
+     {
+      "t": "حالة عدم تعيين $\\infty-\\infty$، نضرب بالمرافق: $\\sqrt{4x^2+x}-2x=\\dfrac{x}{\\sqrt{4x^2+x}+2x}$"
+     },
+     {
+      "t": "من أجل $x>0$: $=\\dfrac{1}{\\sqrt{4+\\frac{1}{x}}+2}$"
+     },
+     {
+      "t": "النهاية $\\dfrac{1}{2+2}=\\dfrac{1}{4}$"
+     }
+    ],
+    "final": "$\\dfrac{1}{4}$",
+    "rubric": [
+     {
+      "t": "تحديد حالة عدم التعيين والضرب بالمرافق",
+      "marks": 12
+     },
+     {
+      "t": "تبسيط الكسر بالقسمة على $x$",
+      "marks": 10
+     },
+     {
+      "t": "الناتج $\\dfrac{1}{4}$",
+      "marks": 8
+     }
+    ]
+   }
+  }
+ ]
+}

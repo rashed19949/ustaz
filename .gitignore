@@ -1,0 +1,6 @@
+public_html/private/config.php
+public_html/private/data.sqlite*
+dist-test/
+__pycache__/
+*.zip
+.DS_Store

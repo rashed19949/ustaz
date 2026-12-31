@@ -1,0 +1,114 @@
+{
+ "ready": [
+  "seq-general",
+  "cx-exp",
+  "prob-conditional"
+ ],
+ "exams": [
+  {
+   "id": "sample-a",
+   "title": "عيّنة تجريبية (أ)",
+   "year": 2027,
+   "session": "عيّنة",
+   "kind": "sample",
+   "sample": true,
+   "duration": 60,
+   "count": 6,
+   "marks": 80
+  },
+  {
+   "id": "sample-b",
+   "title": "عيّنة تجريبية (ب)",
+   "year": 2027,
+   "session": "عيّنة",
+   "kind": "sample",
+   "sample": true,
+   "duration": 60,
+   "count": 6,
+   "marks": 80
+  }
+ ],
+ "papers": 2,
+ "byLesson": {
+  "limits-infinity": [
+   {
+    "exam": "sample-a",
+    "q": "a1"
+   },
+   {
+    "exam": "sample-a",
+    "q": "a2"
+   },
+   {
+    "exam": "sample-a",
+    "q": "a5"
+   },
+   {
+    "exam": "sample-a",
+    "q": "a6"
+   },
+   {
+    "exam": "sample-b",
+    "q": "b1"
+   },
+   {
+    "exam": "sample-b",
+    "q": "b2"
+   },
+   {
+    "exam": "sample-b",
+    "q": "b4"
+   },
+   {
+    "exam": "sample-b",
+    "q": "b6"
+   }
+  ],
+  "limits-real": [
+   {
+    "exam": "sample-a",
+    "q": "a3"
+   },
+   {
+    "exam": "sample-b",
+    "q": "b3"
+   }
+  ],
+  "deriv-review": [
+   {
+    "exam": "sample-a",
+    "q": "a4"
+   }
+  ],
+  "continuity": [
+   {
+    "exam": "sample-b",
+    "q": "b5"
+   }
+  ]
+ },
+ "frequency": [
+  {
+   "lesson": "limits-infinity",
+   "papers": 2,
+   "questions": 8
+  },
+  {
+   "lesson": "limits-real",
+   "papers": 2,
+   "questions": 2
+  },
+  {
+   "lesson": "deriv-review",
+   "papers": 1,
+   "questions": 1
+  },
+  {
+   "lesson": "continuity",
+   "papers": 1,
+   "questions": 1
+  }
+ ],
+ "textbook": [],
+ "version": "8cc99aa87b"
+}

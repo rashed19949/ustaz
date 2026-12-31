@@ -1,0 +1,741 @@
+{
+ "subject": "الرياضيات – الثالث الثانوي العلمي",
+ "curriculum": "منهاج دمشق الموحّد",
+ "book": {
+  "title": "الرياضيات، الجزءان الأول والثاني – وزارة التربية",
+  "edition": "طبعة العام الدراسي 2021–2022"
+ },
+ "note": "الوحدات والدروس وأرقام الصفحات حسب فهرس كتاب الوزارة (طبعة 2021–2022). تُراجَع مع الطبعة المعدّلة الحالية.",
+ "units": [
+  {
+   "id": "sequences",
+   "title": "تذكرة بالمتتاليات، والإثبات بالتدريج",
+   "book": {
+    "part": 1,
+    "page": 13,
+    "exercises": 22
+   },
+   "lessons": [
+    {
+     "id": "seq-general",
+     "title": "عموميات عن المتتاليات",
+     "status": "ready",
+     "book": {
+      "part": 1,
+      "page": 14
+     }
+    },
+    {
+     "id": "seq-induction",
+     "title": "البرهان بالتدريج أو بالاستقراء الرياضي",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 19
+     }
+    }
+   ]
+  },
+  {
+   "id": "limits",
+   "title": "التوابع: النهايات والاستمرار",
+   "book": {
+    "part": 1,
+    "page": 27,
+    "exercises": 67
+   },
+   "lessons": [
+    {
+     "id": "limits-infinity",
+     "title": "نهاية تابع عند اللانهاية",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 31
+     }
+    },
+    {
+     "id": "limits-real",
+     "title": "نهاية تابع عند عدد حقيقي",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 35
+     }
+    },
+    {
+     "id": "limits-operations",
+     "title": "العمليات على النهايات",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 39
+     }
+    },
+    {
+     "id": "limits-comparison",
+     "title": "مبرهنات المقارنة",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 43
+     }
+    },
+    {
+     "id": "limits-composite",
+     "title": "نهاية تابع مركّب",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 47
+     }
+    },
+    {
+     "id": "oblique-asymptote",
+     "title": "المقارب المائل",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 50
+     }
+    },
+    {
+     "id": "continuity",
+     "title": "الاستمرار",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 52
+     }
+    },
+    {
+     "id": "continuity-equations",
+     "title": "التوابع المستمرة وحل المعادلات",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 55
+     }
+    }
+   ]
+  },
+  {
+   "id": "derivatives",
+   "title": "التوابع: الاشتقاق",
+   "book": {
+    "part": 1,
+    "page": 77,
+    "exercises": 104
+   },
+   "lessons": [
+    {
+     "id": "deriv-review",
+     "title": "تعاريف (تذكرة)",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 79
+     }
+    },
+    {
+     "id": "deriv-usual",
+     "title": "مشتقات بعض التوابع المألوفة (تذكرة)",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 82
+     }
+    },
+    {
+     "id": "deriv-applications",
+     "title": "تطبيقات الاشتقاق",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 85
+     }
+    },
+    {
+     "id": "deriv-composite",
+     "title": "اشتقاق تابع مركّب",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 90
+     }
+    },
+    {
+     "id": "deriv-higher",
+     "title": "المشتقات من مراتب عليا",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 95
+     }
+    }
+   ]
+  },
+  {
+   "id": "seq-limits",
+   "title": "نهاية متتالية",
+   "book": {
+    "part": 1,
+    "page": 113,
+    "exercises": 137
+   },
+   "lessons": [
+    {
+     "id": "seqlim-review",
+     "title": "نهاية متتالية: تذكرة",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 115
+     }
+    },
+    {
+     "id": "seqlim-theorems",
+     "title": "مبرهنات تخص النهايات",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 120
+     }
+    },
+    {
+     "id": "seqlim-monotone",
+     "title": "تقارب المتتاليات المطّردة",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 124
+     }
+    },
+    {
+     "id": "seqlim-adjacent",
+     "title": "متتاليات متجاورة",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 129
+     }
+    }
+   ]
+  },
+  {
+   "id": "ln",
+   "title": "التابع اللوغاريتمي النيبيري",
+   "book": {
+    "part": 1,
+    "page": 147,
+    "exercises": 171
+   },
+   "lessons": [
+    {
+     "id": "ln-def",
+     "title": "التابع اللوغاريتمي النيبيري",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 149
+     }
+    },
+    {
+     "id": "ln-product",
+     "title": "لوغاريتم جداء ضرب",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 155
+     }
+    },
+    {
+     "id": "ln-study",
+     "title": "دراسة التابع اللوغاريتمي ln",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 159
+     }
+    },
+    {
+     "id": "ln-composite",
+     "title": "مشتق التابع المركّب ln∘u",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 163
+     }
+    },
+    {
+     "id": "ln-limits",
+     "title": "نهايات مهمة تتعلق بالتابع اللوغاريتمي",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 163
+     }
+    }
+   ]
+  },
+  {
+   "id": "exp",
+   "title": "التابع الأسي",
+   "book": {
+    "part": 1,
+    "page": 181,
+    "exercises": 209
+   },
+   "lessons": [
+    {
+     "id": "exp-def",
+     "title": "التابع الأسي النيبيري",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 181
+     }
+    },
+    {
+     "id": "exp-properties",
+     "title": "خواص التابع الأسي",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 187
+     }
+    },
+    {
+     "id": "exp-study",
+     "title": "دراسة التابع الأسي",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 191
+     }
+    },
+    {
+     "id": "exp-limits",
+     "title": "نهايات مهمة تتعلق بالتابع الأسي",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 195
+     }
+    },
+    {
+     "id": "exp-ax",
+     "title": "دراسة توابع من النمط x↦aˣ",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 200
+     }
+    },
+    {
+     "id": "diff-eq",
+     "title": "معادلات تفاضلية بسيطة",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 204
+     }
+    }
+   ]
+  },
+  {
+   "id": "integration",
+   "title": "التكامل والتوابع الأصلية",
+   "book": {
+    "part": 1,
+    "page": 217,
+    "exercises": 244
+   },
+   "lessons": [
+    {
+     "id": "antiderivatives",
+     "title": "التوابع الأصلية",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 219
+     }
+    },
+    {
+     "id": "antideriv-rules",
+     "title": "بعض قواعد حساب التوابع الأصلية",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 223
+     }
+    },
+    {
+     "id": "integral-def",
+     "title": "التكامل المحدد وخواصه",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 228
+     }
+    },
+    {
+     "id": "integral-techniques",
+     "title": "التكامل بالتجزئة وتكامل التوابع الكسرية",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 231
+     }
+    },
+    {
+     "id": "integral-area",
+     "title": "التكامل المحدد وحساب المساحة",
+     "status": "soon",
+     "book": {
+      "part": 1,
+      "page": 237
+     }
+    }
+   ]
+  },
+  {
+   "id": "space-vectors",
+   "title": "الأشعة في الفراغ",
+   "book": {
+    "part": 2,
+    "page": 13,
+    "exercises": 35
+   },
+   "lessons": [
+    {
+     "id": "vec-general",
+     "title": "عموميات",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 13
+     }
+    },
+    {
+     "id": "vec-dependence",
+     "title": "الارتباط الخطي لثلاثة أشعة",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 17
+     }
+    },
+    {
+     "id": "vec-frame",
+     "title": "المعلم في الفراغ",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 21
+     }
+    },
+    {
+     "id": "vec-distance",
+     "title": "المسافة في الفراغ",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 25
+     }
+    },
+    {
+     "id": "vec-barycenter",
+     "title": "مركز الأبعاد المتناسبة في الفراغ",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 28
+     }
+    }
+   ]
+  },
+  {
+   "id": "space-dot",
+   "title": "الجداء السلمي في الفراغ",
+   "book": {
+    "part": 2,
+    "page": 45,
+    "exercises": 64
+   },
+   "lessons": [
+    {
+     "id": "dot-plane",
+     "title": "الجداء السلمي في المستوي (تذكرة)",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 48
+     }
+    },
+    {
+     "id": "dot-space",
+     "title": "الجداء السلمي في الفراغ",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 51
+     }
+    },
+    {
+     "id": "dot-orthogonality",
+     "title": "التعامد في الفراغ",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 54
+     }
+    },
+    {
+     "id": "plane-equation",
+     "title": "المعادلة الديكارتية لمستوٍ",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 57
+     }
+    }
+   ]
+  },
+  {
+   "id": "lines-planes",
+   "title": "المستقيمات والمستويات في الفراغ",
+   "book": {
+    "part": 2,
+    "page": 73,
+    "exercises": 94
+   },
+   "lessons": [
+    {
+     "id": "lp-barycentric",
+     "title": "المستقيم والمستوي بصفتهما مراكز أبعاد متناسبة",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 78
+     }
+    },
+    {
+     "id": "lp-parametric",
+     "title": "التمثيلات الوسيطية",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 82
+     }
+    },
+    {
+     "id": "lp-intersections",
+     "title": "تقاطع مستقيمات ومستويات",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 85
+     }
+    },
+    {
+     "id": "lp-three-planes",
+     "title": "تقاطع ثلاثة مستويات",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 88
+     }
+    }
+   ]
+  },
+  {
+   "id": "complex",
+   "title": "الأعداد العقدية",
+   "book": {
+    "part": 2,
+    "page": 99,
+    "exercises": 122
+   },
+   "lessons": [
+    {
+     "id": "cx-set",
+     "title": "مجموعة الأعداد العقدية",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 103
+     }
+    },
+    {
+     "id": "cx-conjugate",
+     "title": "مرافق عدد عقدي",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 106
+     }
+    },
+    {
+     "id": "cx-trig",
+     "title": "الشكل المثلثي لعدد عقدي",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 108
+     }
+    },
+    {
+     "id": "cx-modulus",
+     "title": "طويلة عدد عقدي وزاويته",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 111
+     }
+    },
+    {
+     "id": "cx-exp",
+     "title": "الشكل الأسي لعدد عقدي",
+     "status": "ready",
+     "book": {
+      "part": 2,
+      "page": 114
+     }
+    },
+    {
+     "id": "cx-quadratic",
+     "title": "المعادلات من الدرجة الثانية ذات الأمثال الحقيقية",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 117
+     }
+    }
+   ]
+  },
+  {
+   "id": "complex-geometry",
+   "title": "تطبيقات الأعداد العقدية في الهندسة",
+   "book": {
+    "part": 2,
+    "page": 127,
+    "exercises": 140
+   },
+   "lessons": [
+    {
+     "id": "cxg-vectors",
+     "title": "تمثيل الأشعة بأعداد عقدية",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 128
+     }
+    },
+    {
+     "id": "cxg-use",
+     "title": "استعمال العدد العقدي الممثل لشعاع",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 130
+     }
+    },
+    {
+     "id": "cxg-transforms",
+     "title": "الكتابة العقدية للتحويلات الهندسية",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 134
+     }
+    }
+   ]
+  },
+  {
+   "id": "counting",
+   "title": "التحليل التوافقي",
+   "book": {
+    "part": 2,
+    "page": 147,
+    "exercises": 164
+   },
+   "lessons": [
+    {
+     "id": "cnt-lists",
+     "title": "إنشاء قوائم من عناصر مجموعة",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 149
+     }
+    },
+    {
+     "id": "cnt-combinations",
+     "title": "التوافيق",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 153
+     }
+    },
+    {
+     "id": "cnt-binomial",
+     "title": "خواص عدد التوافيق، ومنشور ذي الحدين",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 156
+     }
+    }
+   ]
+  },
+  {
+   "id": "probability",
+   "title": "الاحتمالات",
+   "book": {
+    "part": 2,
+    "page": 169,
+    "exercises": 198
+   },
+   "lessons": [
+    {
+     "id": "prob-conditional",
+     "title": "الاحتمالات المشروطة",
+     "status": "ready",
+     "book": {
+      "part": 2,
+      "page": 173
+     }
+    },
+    {
+     "id": "prob-random-vars",
+     "title": "المتحولات العشوائية",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 181
+     }
+    },
+    {
+     "id": "prob-independence",
+     "title": "الاستقلال الاحتمالي لمتحولين عشوائيين",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 185
+     }
+    },
+    {
+     "id": "prob-binomial",
+     "title": "المتحولات العشوائية الحدّانية",
+     "status": "soon",
+     "book": {
+      "part": 2,
+      "page": 188
+     }
+    }
+   ]
+  }
+ ]
+}

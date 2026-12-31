@@ -1,0 +1,9 @@
+services:
+  ustaz:
+    build: .
+    ports:
+      - "8090:80"
+    volumes:
+      # الإعدادات وقاعدة البيانات تبقى خارج الحاوية
+      - ./public_html/private:/var/www/html/private
+    restart: unless-stopped
